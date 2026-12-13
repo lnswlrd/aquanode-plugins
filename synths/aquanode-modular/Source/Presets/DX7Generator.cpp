@@ -165,7 +165,7 @@ namespace
                     // above the middle of what it modulates
                     float sum = 0.0f;
                     for (int t : targets[(size_t) op]) sum += pos[(size_t) t].x;
-                    pos[(size_t) op].x = sum / (float) juce::jmax<size_t> (1, targets[(size_t) op].size());
+                    pos[(size_t) op].x = sum / (float) std::max<size_t> (1, targets[(size_t) op].size());
                     row.push_back (op);
                 }
 

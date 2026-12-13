@@ -27,7 +27,7 @@ namespace aquanode::dxui
         juce::Path curve;
         for (size_t i = 0; i < ys.size(); ++i)
         {
-            const float x = plot.getX() + plot.getWidth() * (float) i / (float) juce::jmax<size_t> (1, ys.size() - 1);
+            const float x = plot.getX() + plot.getWidth() * (float) i / (float) std::max<size_t> (1, ys.size() - 1);
             const float y = yFor (ys[i]);
             if (i == 0) curve.startNewSubPath (x, y); else curve.lineTo (x, y);
         }
